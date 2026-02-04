@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "848293511202",
+    "project_id": "valdeiglesisas",
+    "storage_bucket": "valdeiglesisas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848293511202:android:5febfac8e87495117eca7b",
+        "android_client_info": {
+          "package_name": "cinnia.valdeiglesias.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPTdmuLg_I_6VLoLSh3Ht8kfEr_mIvi0Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
